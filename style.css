@@ -1,0 +1,158 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, "Noto Sans JP", sans-serif;
+    background-color: #f4f6fa;
+    color: #243447;
+}
+
+header {
+    background-color: #183b60;
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 14px;
+    color: #d4e2f2;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.register-area {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #0000000d;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 16px;
+    border: 1px solid #d6dce5;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    background-color: #ffffff;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #2563a6;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#search {
+    margin-bottom: 0;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563a6;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #183b60;
+}
+
+.delivery-card {
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #0000000d;
+    overflow-wrap: anywhere;
+}
+
+.delivery-card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.delivery-card p {
+    margin: 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.card-actions button {
+    flex: 1;
+    font-size: 13px;
+    padding: 12px 5px;
+}
+
+.map-button {
+    background-color: #2563a6;
+}
+
+.edit-button {
+    background-color: #64748b;
+}
+
+.delete-button {
+    background-color: #dc3545;
+}
+
+#count {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.empty-message {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+}

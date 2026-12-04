@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#183b60">
+    <title>Delivery Note</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Delivery Note</h1>
+        <p>配達先の住所・メモ管理</p>
+    </header>
+
+    <main>
+        <section class="search-area">
+            <input type="search" id="search"
+                placeholder="名前・住所・メモで検索">
+        </section>
+
+        <section class="register-area">
+            <h2>配達先の登録</h2>
+
+            <form id="deliveryForm">
+                <label for="name">名前</label>
+                <input type="text" id="name"
+                    placeholder="名前を入力" required>
+
+                <label for="address">住所</label>
+                <input type="text" id="address"
+                    placeholder="住所を入力" required>
+
+                <label for="memo">配達メモ</label>
+                <textarea id="memo"
+                    placeholder="入口の場所や目印など"></textarea>
+
+                <button type="submit" id="saveButton">
+                    登録する
+                </button>
+            </form>
+        </section>
+
+        <section class="list-area">
+            <h2>登録済みの配達先</h2>
+            <p id="count">0件</p>
+            <div id="deliveryList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
