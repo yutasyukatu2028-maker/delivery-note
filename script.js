@@ -169,14 +169,23 @@ function deleteDelivery(id) {
     renderDeliveries();
 }
 
+
 // Googleマップとの連携
 function openMap(address) {
-    const url =
-        "https://www.google.com/maps/search/?api=1&query=" +
-        encodeURIComponent(address);
+    const query = encodeURIComponent(address);
 
-    window.open(url, "_blank", "noopener,noreferrer");
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
+        window.location.href =
+            "comgooglemaps://?q=" + query;
+    } else {
+        window.open(
+            "https://www.google.com/maps/search/?api=1&query=" + query,
+            "_blank",
+            "noopener,noreferrer"
+        );
+    }
 }
+
 
 // アプリ起動時に一覧を表示
 renderDeliveries();
